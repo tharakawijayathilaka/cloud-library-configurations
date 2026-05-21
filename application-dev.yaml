@@ -1,0 +1,10 @@
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_URL:http://localhost:9001/eureka/}
+
+logging:
+  level:
+    com.cloudlibrary: DEBUG
+    org.springframework.web: INFO
+    org.hibernate.SQL: DEBUG

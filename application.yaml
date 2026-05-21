@@ -1,0 +1,23 @@
+# Shared config for all Cloud Library services (local native / push to config Git repo)
+eureka:
+  client:
+    service-url:
+      defaultZone: ${EUREKA_URL:http://localhost:9001/eureka/}
+  instance:
+    prefer-ip-address: true
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: always
+
+logging:
+  level:
+    com.cloudlibrary: DEBUG
+    org.springframework.web: INFO

@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: borrowing-service
+  data:
+    mongodb:
+      uri: ${BORROWING_MONGO_URI:mongodb://localhost:27017/cloud_library_borrowings}
+
+server:
+  port: 8083

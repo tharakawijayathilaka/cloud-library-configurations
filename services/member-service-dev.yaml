@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/cloud_library_members
+    username: postgres
+    password: postgres

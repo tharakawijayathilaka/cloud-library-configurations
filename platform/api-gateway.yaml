@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      server:
+        webflux:
+          discovery:
+            locator:
+              enabled: true
+              lower-case-service-id: true
+          routes:
+            - id: member-service
+              uri: lb://member-service
+              predicates:
+                - Path=/members/**
+
+            - id: book-service
+              uri: lb://book-service
+              predicates:
+                - Path=/books/**
+
+            - id: borrowing-service
+              uri: lb://borrowing-service
+              predicates:
+                - Path=/borrowings/**
+
+server:
+  port: 8080

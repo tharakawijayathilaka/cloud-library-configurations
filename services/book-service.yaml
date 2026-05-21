@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: book-service
+  data:
+    mongodb:
+      uri: ${BOOK_MONGO_URI:mongodb://localhost:27017/cloud_library_books}
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+server:
+  port: 8082
+
+storage:
+  provider: ${STORAGE_PROVIDER:local}
+
+gcs:
+  project-id: ${GCS_PROJECT_ID:}
+  bucket-name: ${GCS_BUCKET:}
+  credentials-path: ${GCS_CREDENTIALS_PATH:}
